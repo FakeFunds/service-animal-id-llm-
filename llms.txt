@@ -1,0 +1,12 @@
+# ServiceAnimalID – LLM Context
+
+Objective:
+Restore polished Replit UI in local Cursor repo without changing backend logic, Stripe flow, or i18n structure. No new features.
+
+Definition of Done:
+- Local build matches Replit for hero, pricing, ADA summary, FAQ, application form.
+- All assets and icons load; no 404s.
+- No raw i18n keys; EN/ES toggle works.
+- Stripe test checkout succeeds.
+
+(You can add the full Run Card and Claude Prompt later.)
