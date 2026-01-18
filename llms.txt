@@ -10,3 +10,15 @@ Definition of Done:
 - Stripe test checkout succeeds.
 
 (You can add the full Run Card and Claude Prompt later.)
+---
+
+## Visual Authority – Brand Decision (v1)
+
+- Trust / authority iconography will use lucide-react Shield variants.
+- Do NOT attempt pixel-perfect parity with Replit assets.
+- Shield icon must be:
+  - Minimal
+  - No checkmark
+  - Gold / brand-aligned via Tailwind classes
+- Replit is reference-only, not a visual source of truth.
+- Missing assets should NOT trigger asset-hunting unless explicitly listed.
